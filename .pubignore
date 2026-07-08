@@ -1,0 +1,16 @@
+.claude
+.dart_tool
+build/
+coverage/
+doc/
+docs/
+integration_test_app/
+Containerfile
+Makefile
+addlicense_config.txt
+tool/
+CLAUDE.md
+site/
+*.log
+*.vm.json
+header_template.txt
